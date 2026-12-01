@@ -68,13 +68,11 @@
   <img width="40" src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git"/>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./snow_px_light.svg"/>
-  <img width="100%" src="./snow_px.svg" alt="Snow falling on pine trees and a little cabin"/>
-</picture>
-
 <p align="center">
   <i>Building, one commit at a time.</i>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=100:ffafcc,66:cdb4db,33:a2d2ff,0:caffbf&height=120&section=footer" alt=""/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./snow_px_light.svg"/>
+  <img width="100%" src="./snow_px.svg" alt="Snow falling on pine trees and a little cabin"/>
+</picture>
